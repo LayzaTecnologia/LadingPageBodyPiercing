@@ -5,9 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Júlia Gonzaga Body Piercing</title>
     <link rel="stylesheet" href="index.css">
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
+
+    <div class="sidebar-socials">
+        <a href="https://www.instagram.com/juliagonzagabodypiercer/" target="_blank">Instagram</a>
+        <a href="https://wa.me/5531986495624" target="_blank">WhatsApp</a>
+    </div>
 
     <header>
         <nav>
@@ -15,65 +20,128 @@
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#localizacao">Localização</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
         </nav>
     </header>
 
     <section id="home">
-        <h1>Sua Arte, Sua Identidade</h1>
-        <p>Perfurações corporais com biossegurança, joias de alta qualidade e um atendimento focado no seu bem-estar e estilo.</p>
-        <a href="#servicos" class="btn">Conheça nossos serviços</a>
+        <div class="home-content">
+            <h1>Sua Arte,<br><span class="accent">Sua Identidade</span></h1>
+            <p>Perfurações corporais com biossegurança, joias de alta qualidade e um atendimento focado no seu bem-estar e estilo.</p>
+            <a href="#servicos" class="btn">Conheça nossos serviços</a>
+        </div>
+        
+        <div class="home-image-container">
+            <img src="/img/profissionalPessoa.png" alt="Body Piercing" class="hero-img">
+            <div class="home-meta">
+                <span>Júlia Gonzada Body Piercing</span>
+            </div>
+        </div>
     </section>
 
     <section id="servicos">
-        <h2 class="section-title">Nossos Serviços</h2>
+        <div class="services-header">
+            <span class="bg-watermark">PIERCING</span>
+            <span class="section-number">01</span>
+            <h2 class="section-title">Nossos Serviços</h2>
+        </div>
+        
         <div class="cards-container">
             <div class="card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1512413316925-fd4b93f31521?auto=format&fit=crop&q=80&w=500" alt="Perfuração Segura">
+                </div>
+                <span class="card-num">01</span>
                 <h3>Perfurações</h3>
                 <p>Procedimentos seguros, assépticos e realizados com materiais de titânio para garantir a melhor cicatrização.</p>
             </div>
+            
             <div class="card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&q=80&w=500" alt="Joias Finas">
+                </div>
+                <span class="card-num">02</span>
                 <h3>Atualização de Joias</h3>
                 <p>Troca segura de joias para furos já cicatrizados, com uma curadoria de peças modernas e elegantes.</p>
             </div>
+            
             <div class="card">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=500" alt="Consultoria Especializada">
+                </div>
+                <span class="card-num">03</span>
                 <h3>Consultoria e Cuidados</h3>
                 <p>Acompanhamento completo durante todo o processo de cicatrização do seu piercing.</p>
             </div>
         </div>
     </section>
 
-    <section id="contato">
-        <h2 class="section-title" style="text-align: center;">Fale Conosco</h2>
-        <div class="contato-container">
+    <section id="localizacao">
+        <div class="location-container">
+            <div class="location-info">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Onde Estamos</h2>
+                <p>Nosso espaço foi planejado estrategicamente para te receber com o máximo de conforto, privacidade e absoluto rigor sanitário.</p>
+                
+                <div class="address-text">
+                    <strong>Estúdio Júlia Gonzaga Body Piercing</strong><br>
+                    R. Maria Matos, 25 - Centro<br>
+                    Coronel Fabriciano - MG, 35170-111<br>
+                    <span class="schedule-alert">Atendimento exclusivo com hora marcada.</span>
+                </div>
+            </div>
             
-            <form class="formulario" action="https://formsubmit.co/juliagonzagabodypiercer@gmail.com" method="POST">
-    
-                <input type="hidden" name="_next" value="https://seusite.com.br/obrigado.html">
-                <input type="hidden" name="_captcha" value="false">
+            <div class="location-map">
+                <div class="map-placeholder">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Rua%20Maria%20Matos,%2025%20-%20Centro,%20Coronel%20Fabriciano%20-%20MG,%2035170-111&t=&z=17&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                <input type="text" name="nome" placeholder="Seu Nome" required>
-                <input type="email" name="email" placeholder="Seu E-mail" required>
-                <textarea name="mensagem" rows="5" placeholder="Sua Mensagem..." required></textarea>
+    <section id="contato">
+        <div class="contato-container">
+            <div class="form-side">
+                <h3 class="contact-subtitle">Deixe sua mensagem</h3>
+                <form class="formulario" action="https://formsubmit.co/juliagonzagabodypiercer@gmail.com" method="POST">
+                    <input type="hidden" name="_next" value="https://seusite.com.br/obrigado.html">
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <div class="input-group">
+                        <input type="text" name="nome" placeholder="Seu Nome" required>
+                        <input type="email" name="email" placeholder="Seu E-mail" required>
+                    </div>
+                    <textarea name="mensagem" rows="4" placeholder="Sua Mensagem..." required></textarea>
+                    
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </div>
+            <div class="info-side">
+                <h3 class="contact-subtitle">Canais diretos</h3>
                 
-                <button type="submit">Enviar Mensagem</button>
-            </form>
+                <div class="contact-buttons-grid">
+                    <a href="https://wa.me/5531986495624?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços." target="_blank" class="link-btn btn-whatsapp">
+                        Mensagem no WhatsApp
+                    </a>
 
-            <div class="info-contato">
-                <h3>Ou fale diretamente por:</h3>
-                
-                <a href="https://wa.me/5531986495624?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20os%20serviços." target="_blank" class="link-btn btn-whatsapp">
-                    Mensagem no WhatsApp
-                </a>
+                    <a href="https://www.instagram.com/juliagonzagabodypiercer/" target="_blank" class="link-btn btn-instagram">
+                        Visite meu Instagram
+                    </a>
 
-                <a href="https://www.instagram.com/juliagonzagabodypiercer/" target="_blank" class="link-btn btn-instagram">
-                    Visite meu Instagram
-                </a>
-
-                <a href="mailto:juliagonzagabodypiercer@gmail.com?subject=Contato via Landing Page" target="_blank" class="link-btn btn-email">
-                    Enviar um E-mail
-                </a>
+                    <a href="mailto:juliagonzagabodypiercer@gmail.com?subject=Contato via Landing Page" target="_blank" class="link-btn btn-email">
+                        Enviar um E-mail
+                    </a>
+                </div>
             </div>
 
         </div>
